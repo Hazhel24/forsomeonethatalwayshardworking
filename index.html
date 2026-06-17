@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appreciate Letter #3</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <section class="book-shell" aria-label="Appreciate letter book">
+        <div class="book" id="book">
+          <button
+            class="cover"
+            id="coverButton"
+            type="button"
+            aria-label="Buka buku"
+          >
+            <img src="cover.png" alt="Cover Appreciate Letter" />
+          </button>
+
+          <div class="paper-spread" aria-live="polite">
+            <article class="page page-left">
+              <p class="page-number" id="leftPageNumber"></p>
+              <div class="page-content" id="leftPage"></div>
+            </article>
+
+            <article class="page page-right">
+              <p class="page-number" id="rightPageNumber"></p>
+              <div class="page-content" id="rightPage"></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button
+            class="icon-button"
+            id="prevPage"
+            type="button"
+            aria-label="Halaman sebelumnya"
+          >
+            <span aria-hidden="true">‹</span>
+          </button>
+          <p class="progress" id="progressText">Cover</p>
+          <button
+            class="icon-button"
+            id="nextPage"
+            type="button"
+            aria-label="Halaman berikutnya"
+          >
+            <span aria-hidden="true">›</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <template id="pages">
+      <section class="page-copy">
+        <h1>Dear Wulan <3</h1>
+        <br />
+        <p>Hay hayyy Wulannn.</p>
+
+        <p>I know you doing yur best lho yakkk N IM SOO PROUD OF YOUUU SYGG</p>
+
+        <p>
+          Maaf yah jika halnya kamu merasa kurang nyaman dengan aku.... aku
+          hanya tidak ingin kamuh sedih denganku sedikitPUN
+        </p>
+
+        <p>
+          N aku akan selalu disini... sebagai seseorang yang menjadi tempat
+          beristirahatmu tanpa adanya ekspetasi yang membuatmu overwhelm dan
+          seseorang yang selalu mendukung dan appreciate anything you do
+        </p>
+      </section>
+
+      <section class="page-copy">
+        <h2>Little Things</h2>
+        <br />
+        <p>
+          Aku tau kok mungkin ada rasa engga enakan atau apapun itu mengenai aku
+          yang selalu ngasih appreciate buat kamu. But plzz, jangan merasa
+          terbebani yaa. Justru karena kamu menerima diri aku apa adanya, aku
+          tuh bener-bener seneng kokkk ^^.
+        </p>
+
+        <p>
+          I WILL ALWAYS APPRECIATE KAMUH for anything you do and i will never
+          judge you yaaww. Mau kamu lagi happy, capek, badmood, banyak cerita,
+          banyak ngeluh, atau bahkan cuma pengen diem aja, semuanya tetap Wulan
+          yang aku kenal dan aku sayangi. Jadi pelan-pelan aja yaa, be yourself,
+          karena aku suka kamu sebagai diri kamu sendiri <3.
+        </p>
+      </section>
+
+      <section class="page-copy">
+        <h2>For My Someone</h2>
+        <br />
+        <p>
+          Wulannnn, daily reminder yakkk ^^ Kamuh tuh cantikkkk bangettt, cantik
+          senyumnya, matanya, n pokoknya semuanya ahhh mehehew :3 N if someday
+          kamu merasa engga ada yang mencintaimu, plz remember this yaaa... Aku
+          bakal selalu sayang sama kamu apa adanya kok, entah kamu lagi senang,
+          sedih, capek, badmood, or merasa sendirian, i will always choose and
+          love you sooo much <3 n love everything about youuuu
+        </p>
+      </section>
+
+      <section class="page-copy">
+        <h2>I Want You To Know</h2>
+        <br />
+        <p>
+          Aku cuma mau kamu tau yaa ^^ I LOVE EVERYTHING ABOUT UUUU mehehew :3
+          beneran kokk, semuanya tentang kamu aku sukaaa bangetttt
+        </p>
+
+        <p>
+          Aku bakal tetap mencintaimu apa adanya, karena buat aku kamuh tuh
+          engga perlu berubah jadi siapapun untuk dicintai. I'll always love
+          everything about you n i will always choose you mehehew <3
+        </p>
+      </section>
+
+      <section class="page-copy">
+        <h2>Thank You</h2>
+
+        <p>Terima kasih udah hadir di hidup aku ^^</p>
+
+        <p>
+          Makasih yaa udah tetap menjadi Wulan yang aku kenal, yang selalu
+          berusaha dengerin cerita aku, nemenin aku, bahkan disaat kamu capek,
+          sibuk, atau sebenarnya engga bisa tapi masih berusaha buat ada untuk
+          aku.
+        </p>
+
+        <p>
+          Makasih juga udah ngajarin aku banyak hal tentang memahami, menerima,
+          mendukung, n bertumbuh bersama mehehew :3
+        </p>
+
+        <p>
+          N yang paling penting, makasih yaa udah menjadi seseorang yang sangat
+          spesial dalam hidup aku, honestly i feel so lucky that i get to know,
+          love, n grow together with someone as wonderful as you <3
+        </p>
+      </section>
+
+      <section class="page-copy closing-page">
+        <h2>Always</h2>
+
+        <p>Pokoknya aku bakal selalu ada di samping kamu kokk ^^</p>
+
+        <p>
+          N aku bakal selalu berusaha buat hal-hal tentang kamu semampu aku,
+          karena kamu berharga banget buat aku.
+        </p>
+
+        <p>
+          N aku bakal selalu appreciate hal-hal kecil yang kamu lakuin, cause i
+          know kamu selalu do your best kannn ? mehehew :3
+        </p>
+
+        <p>
+          Jadi menurut aku itu harus harus banget diapresiasi, entah hal kecil
+          ataupun besar, asalkan itu tentang kamu <3
+        </p>
+
+        <p class="signature">
+          With sooo much love,<br />
+          Krisna <3
+        </p>
+      </section>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
